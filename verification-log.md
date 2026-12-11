@@ -23,3 +23,7 @@ Every entry in the live manifest (245 previews + 31 before images) was downloade
 ## Failures
 
 None. Every image returned HTTP 200 and matched its manifest SHA-256.
+
+## Release-candidate re-shots addendum (2026-12-11)
+
+10 images (1 replaced + 9 added) downloaded unauthenticated from pinned commit `ae906daaf663a09b71928b0177a567583721f779` and SHA-256-verified against the manifest: **10/10 PASS**. Total verified images now 254 previews + 31 befores.

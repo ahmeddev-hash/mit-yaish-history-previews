@@ -70,3 +70,18 @@ status, display status, article reference, and asset SHA-256.
 [verification-log.csv](verification-log.csv) — all 276 images (245 previews
 + 31 befores) downloaded unauthenticated from their pinned URLs and
 SHA-256-verified against this manifest: 276/276 pass.
+
+## Release-candidate re-shots (2026-12-11)
+
+Original 245 previews were captured at app commit `808363f`. After the
+DEC-D3 search improvement, home history eligibility fix, and C1-02 earring
+removal, only the affected screens were re-shot at release candidate
+`f9cb2bef30af4d5c95059343ad1b0906cffc1efe`: 1 replacement
+(`current/scholars1_light_18sp_full.png`) + 9 additions (app home light/dark,
+home history section, search light/dark, search-by-year, C1-02 person unit
+light/dark). Total previews: **254**. Unaffected screens were proven
+unchanged: 6 of 8 sample re-shoots pixel-identical, 2 explained harness
+differences. Re-shot images are pinned to commit
+`ae906daaf663a09b71928b0177a567583721f779` in `manifest.json`
+(`release_candidate_reshot: true`); all other images remain pinned to
+`165945edb92e99e5ad0e761e37dcf9298f4c17dd`.

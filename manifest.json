@@ -4,14 +4,17 @@
     "branch": "main",
     "mit_yaish_commit": "808363f",
     "mit_yaish_branch": "arch/unification-release-prep",
-    "total": 245,
+    "total": 254,
     "generated": "2026-12-11",
     "pinned_commit": "165945edb92e99e5ad0e761e37dcf9298f4c17dd",
     "before_images_total": 31,
     "contact_sheets_total": 45,
     "contact_sheets_commit": "b54d4ab088878aa788f7bcd75c3f673b6bef8e2a",
     "portrait_classification": "portrait-classification.json",
-    "verification_log": "verification-log.md"
+    "verification_log": "verification-log.md",
+    "release_candidate_commit": "f9cb2bef30af4d5c95059343ad1b0906cffc1efe",
+    "release_candidate_reshot_commit": "ae906daaf663a09b71928b0177a567583721f779",
+    "capture_commit_note": "Original 245 previews captured at mit_yaish_commit 808363f; 1 replaced + 9 added re-shots captured at release_candidate_commit. Unaffected screens proven unchanged (6/8 sample re-shoots pixel-identical, 2 explained harness diffs)."
   },
   "images": [
     {
@@ -924,8 +927,10 @@
       "theme": "light",
       "size": "18sp",
       "position": "full",
-      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/165945edb92e99e5ad0e761e37dcf9298f4c17dd/current/scholars1_light_18sp_full.png",
-      "sha256": "8cbd541ea040ad90d4af1baaa6a39b0664c648b3d3c942cb640f2c98a29c29b0"
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/current/scholars1_light_18sp_full.png",
+      "sha256": "823f199774a517848b9b6819800731f26f5b74c29290cc3cb62608b88d7ccfd7",
+      "release_candidate_reshot": true,
+      "reshot_note": "Re-shot at release candidate: C1-02 earring removed (owner decision 2026-12-11). Original capture pinned at 165945ed."
     },
     {
       "file": "scholars1_light_18sp_mid-1.png",
@@ -2708,6 +2713,114 @@
       "position": "top",
       "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/165945edb92e99e5ad0e761e37dcf9298f4c17dd/new/stats2021_light_large_top.png",
       "sha256": "0b4a76c049f69574e54af53715ab6593582ce0e303e5fb6bd2179713b6aa047f"
+    },
+    {
+      "file": "scholars1_light_18sp_mid-c102.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-c102",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/current/scholars1_light_18sp_mid-c102.png",
+      "sha256": "74509a3b2e22cbc45088bb13566161dc4e9faaa21944fb2cb8b873beb599eb34",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "scholars1_dark_18sp_mid-c102.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-c102",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/current/scholars1_dark_18sp_mid-c102.png",
+      "sha256": "38cf1202fb1bad65bb5bf792006f5e3436288cede327e24d4a48c11948270c10",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "app-home_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "app-home",
+      "article_title_ar": "الصفحة الرئيسية للتطبيق",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/app-home_light_18sp_top.png",
+      "sha256": "9b82c2bd138680ac4bcdc5d90daa7f03309f44cb4362992966b42e5b6910560c",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "app-home_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "app-home",
+      "article_title_ar": "الصفحة الرئيسية للتطبيق",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/app-home_dark_18sp_top.png",
+      "sha256": "eea9c6dd3d5dd34e20c246223399e61aaa964cbcbfd9c1066d383686d26fd5d4",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "app-home_light_18sp_history.png",
+      "set": "new",
+      "article_slug": "app-home",
+      "article_title_ar": "الصفحة الرئيسية — من ذاكرة ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "history",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/app-home_light_18sp_history.png",
+      "sha256": "685a380dd8eae63414a94655bd17c4c1495efdfeb22ac1483130fa5857b1e2f9",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "app-home_dark_18sp_history.png",
+      "set": "new",
+      "article_slug": "app-home",
+      "article_title_ar": "الصفحة الرئيسية — من ذاكرة ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "history",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/app-home_dark_18sp_history.png",
+      "sha256": "f504a333ad0e916fce84c84fa989483ff1addf0dc844b90de8fcf66cae1e5905",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "search_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "search",
+      "article_title_ar": "البحث العام",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/search_light_18sp_top.png",
+      "sha256": "1929f68ce27060d3d86e2a76ce08ce5c55821f2868cee36ae728dfcc8da92e30",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "search_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "search",
+      "article_title_ar": "البحث العام",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/search_dark_18sp_top.png",
+      "sha256": "85d0e5a3ff26afe88f508a1b7dc11ce34ad2b143caab04c6f5a4dc815cec1b3f",
+      "release_candidate_reshot": true
+    },
+    {
+      "file": "search-year_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "search-year",
+      "article_title_ar": "البحث بالسنة 2021",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/ae906daaf663a09b71928b0177a567583721f779/new/search-year_light_18sp_top.png",
+      "sha256": "afbd45cb718fed57020814f932ec110eca2af11b06e85d8e428b33fc8ba05cbb",
+      "release_candidate_reshot": true
     }
   ],
   "before_images": [
