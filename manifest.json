@@ -1,0 +1,2462 @@
+{
+  "meta": {
+    "repo": "ahmeddev-hash/mit-yaish-history-previews",
+    "branch": "main",
+    "mit_yaish_commit": "808363f",
+    "mit_yaish_branch": "arch/unification-release-prep",
+    "total": 245,
+    "generated": "2026-12-11"
+  },
+  "images": [
+    {
+      "file": "abualatta_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "abualatta",
+      "article_title_ar": "مسجد أبو العطا",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/abualatta_dark_18sp_top.png"
+    },
+    {
+      "file": "abualatta_dark_large_top.png",
+      "set": "current",
+      "article_slug": "abualatta",
+      "article_title_ar": "مسجد أبو العطا",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/abualatta_dark_large_top.png"
+    },
+    {
+      "file": "abualatta_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "abualatta",
+      "article_title_ar": "مسجد أبو العطا",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/abualatta_light_18sp_mid-1.png"
+    },
+    {
+      "file": "abualatta_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "abualatta",
+      "article_title_ar": "مسجد أبو العطا",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/abualatta_light_18sp_top.png"
+    },
+    {
+      "file": "abualatta_light_large_top.png",
+      "set": "current",
+      "article_slug": "abualatta",
+      "article_title_ar": "مسجد أبو العطا",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/abualatta_light_large_top.png"
+    },
+    {
+      "file": "american_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "american_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_dark_18sp_top.png"
+    },
+    {
+      "file": "american_dark_large_top.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_dark_large_top.png"
+    },
+    {
+      "file": "american_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_light_18sp_mid-1.png"
+    },
+    {
+      "file": "american_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_light_18sp_top.png"
+    },
+    {
+      "file": "american_light_large_top.png",
+      "set": "current",
+      "article_slug": "american",
+      "article_title_ar": "المدرسة الأمريكان",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/american_light_large_top.png"
+    },
+    {
+      "file": "azhar_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "azhar_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_dark_18sp_top.png"
+    },
+    {
+      "file": "azhar_dark_large_top.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_dark_large_top.png"
+    },
+    {
+      "file": "azhar_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_light_18sp_mid-1.png"
+    },
+    {
+      "file": "azhar_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_light_18sp_top.png"
+    },
+    {
+      "file": "azhar_light_large_top.png",
+      "set": "current",
+      "article_slug": "azhar",
+      "article_title_ar": "تأسيس المعاهد الأزهرية بميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/azhar_light_large_top.png"
+    },
+    {
+      "file": "church_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "church_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_dark_18sp_top.png"
+    },
+    {
+      "file": "church_dark_large_top.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_dark_large_top.png"
+    },
+    {
+      "file": "church_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_light_18sp_mid-1.png"
+    },
+    {
+      "file": "church_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_light_18sp_top.png"
+    },
+    {
+      "file": "church_light_large_top.png",
+      "set": "current",
+      "article_slug": "church",
+      "article_title_ar": "كنيسة العذراء مريم بميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/church_light_large_top.png"
+    },
+    {
+      "file": "fath_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "fath_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_dark_18sp_top.png"
+    },
+    {
+      "file": "fath_dark_large_top.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_dark_large_top.png"
+    },
+    {
+      "file": "fath_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_light_18sp_mid-1.png"
+    },
+    {
+      "file": "fath_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_light_18sp_top.png"
+    },
+    {
+      "file": "fath_light_large_top.png",
+      "set": "current",
+      "article_slug": "fath",
+      "article_title_ar": "مسجد الفتح",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/fath_light_large_top.png"
+    },
+    {
+      "file": "guards_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "guards_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_dark_18sp_top.png"
+    },
+    {
+      "file": "guards_dark_large_top.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_dark_large_top.png"
+    },
+    {
+      "file": "guards_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_light_18sp_mid-1.png"
+    },
+    {
+      "file": "guards_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_light_18sp_top.png"
+    },
+    {
+      "file": "guards_light_large_top.png",
+      "set": "current",
+      "article_slug": "guards",
+      "article_title_ar": "شيوخ خفر ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/guards_light_large_top.png"
+    },
+    {
+      "file": "heroes1_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "heroes1_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_dark_18sp_top.png"
+    },
+    {
+      "file": "heroes1_dark_large_top.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_dark_large_top.png"
+    },
+    {
+      "file": "heroes1_light_18sp_full.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "light",
+      "size": "18sp",
+      "position": "full",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_light_18sp_full.png"
+    },
+    {
+      "file": "heroes1_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_light_18sp_mid-1.png"
+    },
+    {
+      "file": "heroes1_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_light_18sp_top.png"
+    },
+    {
+      "file": "heroes1_light_large_top.png",
+      "set": "current",
+      "article_slug": "heroes1",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الأول",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/heroes1_light_large_top.png"
+    },
+    {
+      "file": "ittihad_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "ittihad_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_dark_18sp_top.png"
+    },
+    {
+      "file": "ittihad_dark_large_top.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_dark_large_top.png"
+    },
+    {
+      "file": "ittihad_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_light_18sp_mid-1.png"
+    },
+    {
+      "file": "ittihad_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_light_18sp_top.png"
+    },
+    {
+      "file": "ittihad_light_large_top.png",
+      "set": "current",
+      "article_slug": "ittihad",
+      "article_title_ar": "مدرسة الاتحاد الابتدائية",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/ittihad_light_large_top.png"
+    },
+    {
+      "file": "madhoun_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "madhoun_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_dark_18sp_top.png"
+    },
+    {
+      "file": "madhoun_dark_large_top.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_dark_large_top.png"
+    },
+    {
+      "file": "madhoun_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_light_18sp_mid-1.png"
+    },
+    {
+      "file": "madhoun_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_light_18sp_top.png"
+    },
+    {
+      "file": "madhoun_light_large_top.png",
+      "set": "current",
+      "article_slug": "madhoun",
+      "article_title_ar": "المأذون الشرعي بميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/madhoun_light_large_top.png"
+    },
+    {
+      "file": "mayors_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "mayors_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_dark_18sp_top.png"
+    },
+    {
+      "file": "mayors_dark_large_top.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_dark_large_top.png"
+    },
+    {
+      "file": "mayors_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_light_18sp_mid-1.png"
+    },
+    {
+      "file": "mayors_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_light_18sp_top.png"
+    },
+    {
+      "file": "mayors_light_large_top.png",
+      "set": "current",
+      "article_slug": "mayors",
+      "article_title_ar": "عمد ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/mayors_light_large_top.png"
+    },
+    {
+      "file": "nahda_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "nahda_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_dark_18sp_top.png"
+    },
+    {
+      "file": "nahda_dark_large_top.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_dark_large_top.png"
+    },
+    {
+      "file": "nahda_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_light_18sp_mid-1.png"
+    },
+    {
+      "file": "nahda_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_light_18sp_top.png"
+    },
+    {
+      "file": "nahda_light_large_top.png",
+      "set": "current",
+      "article_slug": "nahda",
+      "article_title_ar": "مدرسة النهضة",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/nahda_light_large_top.png"
+    },
+    {
+      "file": "prep_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "prep_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_dark_18sp_top.png"
+    },
+    {
+      "file": "prep_dark_large_top.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_dark_large_top.png"
+    },
+    {
+      "file": "prep_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_light_18sp_mid-1.png"
+    },
+    {
+      "file": "prep_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_light_18sp_top.png"
+    },
+    {
+      "file": "prep_light_large_top.png",
+      "set": "current",
+      "article_slug": "prep",
+      "article_title_ar": "مدرسة ميت يعيش الإعدادية",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/prep_light_large_top.png"
+    },
+    {
+      "file": "sawabaa_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "sawabaa_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_dark_18sp_top.png"
+    },
+    {
+      "file": "sawabaa_dark_large_top.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_dark_large_top.png"
+    },
+    {
+      "file": "sawabaa_light_18sp_full.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "full",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_light_18sp_full.png"
+    },
+    {
+      "file": "sawabaa_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_light_18sp_mid-1.png"
+    },
+    {
+      "file": "sawabaa_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_light_18sp_top.png"
+    },
+    {
+      "file": "sawabaa_light_large_top.png",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "article_title_ar": "مسجد السوابعة",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/sawabaa_light_large_top.png"
+    },
+    {
+      "file": "scholars1_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "scholars1_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_dark_18sp_top.png"
+    },
+    {
+      "file": "scholars1_dark_large_top.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_dark_large_top.png"
+    },
+    {
+      "file": "scholars1_light_18sp_full.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "full",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_light_18sp_full.png"
+    },
+    {
+      "file": "scholars1_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_light_18sp_mid-1.png"
+    },
+    {
+      "file": "scholars1_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_light_18sp_top.png"
+    },
+    {
+      "file": "scholars1_light_large_top.png",
+      "set": "current",
+      "article_slug": "scholars1",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الأول)",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars1_light_large_top.png"
+    },
+    {
+      "file": "scholars2_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "scholars2_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_dark_18sp_top.png"
+    },
+    {
+      "file": "scholars2_dark_large_top.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_dark_large_top.png"
+    },
+    {
+      "file": "scholars2_light_18sp_full.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "full",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_light_18sp_full.png"
+    },
+    {
+      "file": "scholars2_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_light_18sp_mid-1.png"
+    },
+    {
+      "file": "scholars2_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_light_18sp_top.png"
+    },
+    {
+      "file": "scholars2_light_large_top.png",
+      "set": "current",
+      "article_slug": "scholars2",
+      "article_title_ar": "ميت يعيش بلد العلم والعلماء – علماء ميت يعيش (الجزء الثاني)",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/scholars2_light_large_top.png"
+    },
+    {
+      "file": "shihabi_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/shihabi_dark_18sp_top.png"
+    },
+    {
+      "file": "shihabi_dark_large_top.png",
+      "set": "current",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/shihabi_dark_large_top.png"
+    },
+    {
+      "file": "shihabi_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/shihabi_light_18sp_mid-1.png"
+    },
+    {
+      "file": "shihabi_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/shihabi_light_18sp_top.png"
+    },
+    {
+      "file": "shihabi_light_large_top.png",
+      "set": "current",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/shihabi_light_large_top.png"
+    },
+    {
+      "file": "wahda_dark_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "wahda_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_dark_18sp_top.png"
+    },
+    {
+      "file": "wahda_dark_large_top.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_dark_large_top.png"
+    },
+    {
+      "file": "wahda_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_light_18sp_mid-1.png"
+    },
+    {
+      "file": "wahda_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_light_18sp_top.png"
+    },
+    {
+      "file": "wahda_light_large_top.png",
+      "set": "current",
+      "article_slug": "wahda",
+      "article_title_ar": "مسجد الوحدة",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/wahda_light_large_top.png"
+    },
+    {
+      "file": "zahid_dark_18sp_top.png",
+      "set": "current",
+      "article_slug": "zahid",
+      "article_title_ar": "مسجد زاهد",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/zahid_dark_18sp_top.png"
+    },
+    {
+      "file": "zahid_dark_large_top.png",
+      "set": "current",
+      "article_slug": "zahid",
+      "article_title_ar": "مسجد زاهد",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/zahid_dark_large_top.png"
+    },
+    {
+      "file": "zahid_light_18sp_mid-1.png",
+      "set": "current",
+      "article_slug": "zahid",
+      "article_title_ar": "مسجد زاهد",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/zahid_light_18sp_mid-1.png"
+    },
+    {
+      "file": "zahid_light_18sp_top.png",
+      "set": "current",
+      "article_slug": "zahid",
+      "article_title_ar": "مسجد زاهد",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/zahid_light_18sp_top.png"
+    },
+    {
+      "file": "zahid_light_large_top.png",
+      "set": "current",
+      "article_slug": "zahid",
+      "article_title_ar": "مسجد زاهد",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/current/zahid_light_large_top.png"
+    },
+    {
+      "file": "aburuwaifi_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "aburuwaifi_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_dark_18sp_top.png"
+    },
+    {
+      "file": "aburuwaifi_dark_large_top.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_dark_large_top.png"
+    },
+    {
+      "file": "aburuwaifi_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_light_18sp_mid-1.png"
+    },
+    {
+      "file": "aburuwaifi_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_light_18sp_top.png"
+    },
+    {
+      "file": "aburuwaifi_light_large_top.png",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "article_title_ar": "مسجد أبو رويفع",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/aburuwaifi_light_large_top.png"
+    },
+    {
+      "file": "boysprimary_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "boysprimary_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_dark_18sp_top.png"
+    },
+    {
+      "file": "boysprimary_dark_large_top.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_dark_large_top.png"
+    },
+    {
+      "file": "boysprimary_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_light_18sp_mid-1.png"
+    },
+    {
+      "file": "boysprimary_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_light_18sp_top.png"
+    },
+    {
+      "file": "boysprimary_light_large_top.png",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "article_title_ar": "معهد البنين الابتدائي الأزهري",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boysprimary_light_large_top.png"
+    },
+    {
+      "file": "boyssecondary_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "boyssecondary",
+      "article_title_ar": "معهد البنين الإعدادي الثانوي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boyssecondary_dark_18sp_top.png"
+    },
+    {
+      "file": "boyssecondary_dark_large_top.png",
+      "set": "new",
+      "article_slug": "boyssecondary",
+      "article_title_ar": "معهد البنين الإعدادي الثانوي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boyssecondary_dark_large_top.png"
+    },
+    {
+      "file": "boyssecondary_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "boyssecondary",
+      "article_title_ar": "معهد البنين الإعدادي الثانوي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boyssecondary_light_18sp_top.png"
+    },
+    {
+      "file": "boyssecondary_light_large_top.png",
+      "set": "new",
+      "article_slug": "boyssecondary",
+      "article_title_ar": "معهد البنين الإعدادي الثانوي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/boyssecondary_light_large_top.png"
+    },
+    {
+      "file": "browse-all_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-all",
+      "article_title_ar": "browse-all",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-all_dark_18sp_top.png"
+    },
+    {
+      "file": "browse-all_light_18sp_scrolled.png",
+      "set": "new",
+      "article_slug": "browse-all",
+      "article_title_ar": "browse-all",
+      "theme": "light",
+      "size": "18sp",
+      "position": "scrolled",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-all_light_18sp_scrolled.png"
+    },
+    {
+      "file": "browse-all_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-all",
+      "article_title_ar": "browse-all",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-all_light_18sp_top.png"
+    },
+    {
+      "file": "browse-education_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-education",
+      "article_title_ar": "browse-education",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-education_light_18sp_top.png"
+    },
+    {
+      "file": "browse-figures_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-figures",
+      "article_title_ar": "browse-figures",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-figures_dark_18sp_top.png"
+    },
+    {
+      "file": "browse-figures_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-figures",
+      "article_title_ar": "browse-figures",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-figures_light_18sp_top.png"
+    },
+    {
+      "file": "browse-health_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-health",
+      "article_title_ar": "browse-health",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-health_light_18sp_top.png"
+    },
+    {
+      "file": "browse-roles_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-roles",
+      "article_title_ar": "browse-roles",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-roles_light_18sp_top.png"
+    },
+    {
+      "file": "browse-worship_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "browse-worship",
+      "article_title_ar": "browse-worship",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/browse-worship_light_18sp_top.png"
+    },
+    {
+      "file": "editor_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "editor",
+      "article_title_ar": "editor",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/editor_dark_18sp_top.png"
+    },
+    {
+      "file": "editor_light_18sp_scrolled.png",
+      "set": "new",
+      "article_slug": "editor",
+      "article_title_ar": "editor",
+      "theme": "light",
+      "size": "18sp",
+      "position": "scrolled",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/editor_light_18sp_scrolled.png"
+    },
+    {
+      "file": "editor_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "editor",
+      "article_title_ar": "editor",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/editor_light_18sp_top.png"
+    },
+    {
+      "file": "expschool_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "expschool",
+      "article_title_ar": "أرض المدرسة التجريبية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/expschool_dark_18sp_top.png"
+    },
+    {
+      "file": "expschool_dark_large_top.png",
+      "set": "new",
+      "article_slug": "expschool",
+      "article_title_ar": "أرض المدرسة التجريبية",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/expschool_dark_large_top.png"
+    },
+    {
+      "file": "expschool_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "expschool",
+      "article_title_ar": "أرض المدرسة التجريبية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/expschool_light_18sp_top.png"
+    },
+    {
+      "file": "expschool_light_large_top.png",
+      "set": "new",
+      "article_slug": "expschool",
+      "article_title_ar": "أرض المدرسة التجريبية",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/expschool_light_large_top.png"
+    },
+    {
+      "file": "girlsprimary_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "girlsprimary_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_dark_18sp_top.png"
+    },
+    {
+      "file": "girlsprimary_dark_large_top.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_dark_large_top.png"
+    },
+    {
+      "file": "girlsprimary_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_light_18sp_mid-1.png"
+    },
+    {
+      "file": "girlsprimary_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_light_18sp_top.png"
+    },
+    {
+      "file": "girlsprimary_light_large_top.png",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "article_title_ar": "معهد الفتيات الابتدائي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlsprimary_light_large_top.png"
+    },
+    {
+      "file": "girlssecondary_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "girlssecondary_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_dark_18sp_top.png"
+    },
+    {
+      "file": "girlssecondary_dark_large_top.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_dark_large_top.png"
+    },
+    {
+      "file": "girlssecondary_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_light_18sp_mid-1.png"
+    },
+    {
+      "file": "girlssecondary_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_light_18sp_top.png"
+    },
+    {
+      "file": "girlssecondary_light_large_top.png",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "article_title_ar": "معهد الفتيات الإعدادي الثانوي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/girlssecondary_light_large_top.png"
+    },
+    {
+      "file": "heroes2_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes2",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثاني",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes2_dark_18sp_top.png"
+    },
+    {
+      "file": "heroes2_dark_large_top.png",
+      "set": "new",
+      "article_slug": "heroes2",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثاني",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes2_dark_large_top.png"
+    },
+    {
+      "file": "heroes2_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes2",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثاني",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes2_light_18sp_top.png"
+    },
+    {
+      "file": "heroes2_light_large_top.png",
+      "set": "new",
+      "article_slug": "heroes2",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثاني",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes2_light_large_top.png"
+    },
+    {
+      "file": "heroes3_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes3",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثالث",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes3_dark_18sp_top.png"
+    },
+    {
+      "file": "heroes3_dark_large_top.png",
+      "set": "new",
+      "article_slug": "heroes3",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثالث",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes3_dark_large_top.png"
+    },
+    {
+      "file": "heroes3_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes3",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثالث",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes3_light_18sp_top.png"
+    },
+    {
+      "file": "heroes3_light_large_top.png",
+      "set": "new",
+      "article_slug": "heroes3",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الثالث",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes3_light_large_top.png"
+    },
+    {
+      "file": "heroes4_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "heroes4_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_dark_18sp_top.png"
+    },
+    {
+      "file": "heroes4_dark_large_top.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_dark_large_top.png"
+    },
+    {
+      "file": "heroes4_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_light_18sp_mid-1.png"
+    },
+    {
+      "file": "heroes4_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_light_18sp_top.png"
+    },
+    {
+      "file": "heroes4_light_large_top.png",
+      "set": "new",
+      "article_slug": "heroes4",
+      "article_title_ar": "أبطال ميت يعيش في حرب أكتوبر – الجزء الرابع",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/heroes4_light_large_top.png"
+    },
+    {
+      "file": "home_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "home",
+      "article_title_ar": "home",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/home_dark_18sp_top.png"
+    },
+    {
+      "file": "home_light_18sp_scrolled.png",
+      "set": "new",
+      "article_slug": "home",
+      "article_title_ar": "home",
+      "theme": "light",
+      "size": "18sp",
+      "position": "scrolled",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/home_light_18sp_scrolled.png"
+    },
+    {
+      "file": "home_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "home",
+      "article_title_ar": "home",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/home_light_18sp_top.png"
+    },
+    {
+      "file": "home_light_large_top.png",
+      "set": "new",
+      "article_slug": "home",
+      "article_title_ar": "home",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/home_light_large_top.png"
+    },
+    {
+      "file": "hospital_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "hospital_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_dark_18sp_top.png"
+    },
+    {
+      "file": "hospital_dark_large_top.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_dark_large_top.png"
+    },
+    {
+      "file": "hospital_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_light_18sp_mid-1.png"
+    },
+    {
+      "file": "hospital_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_light_18sp_top.png"
+    },
+    {
+      "file": "hospital_light_large_top.png",
+      "set": "new",
+      "article_slug": "hospital",
+      "article_title_ar": "مستشفى ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/hospital_light_large_top.png"
+    },
+    {
+      "file": "intro_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "intro",
+      "article_title_ar": "مقدمة – تاريخ ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/intro_dark_18sp_top.png"
+    },
+    {
+      "file": "intro_dark_large_top.png",
+      "set": "new",
+      "article_slug": "intro",
+      "article_title_ar": "مقدمة – تاريخ ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/intro_dark_large_top.png"
+    },
+    {
+      "file": "intro_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "intro",
+      "article_title_ar": "مقدمة – تاريخ ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/intro_light_18sp_top.png"
+    },
+    {
+      "file": "intro_light_large_top.png",
+      "set": "new",
+      "article_slug": "intro",
+      "article_title_ar": "مقدمة – تاريخ ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/intro_light_large_top.png"
+    },
+    {
+      "file": "jamal_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "jamal_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_dark_18sp_top.png"
+    },
+    {
+      "file": "jamal_dark_large_top.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_dark_large_top.png"
+    },
+    {
+      "file": "jamal_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_light_18sp_mid-1.png"
+    },
+    {
+      "file": "jamal_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_light_18sp_top.png"
+    },
+    {
+      "file": "jamal_light_large_top.png",
+      "set": "new",
+      "article_slug": "jamal",
+      "article_title_ar": "مسجد الجمال",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamal_light_large_top.png"
+    },
+    {
+      "file": "jamiya_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "jamiya",
+      "article_title_ar": "مسجد الجمعية الشرعية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamiya_dark_18sp_top.png"
+    },
+    {
+      "file": "jamiya_dark_large_top.png",
+      "set": "new",
+      "article_slug": "jamiya",
+      "article_title_ar": "مسجد الجمعية الشرعية",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamiya_dark_large_top.png"
+    },
+    {
+      "file": "jamiya_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "jamiya",
+      "article_title_ar": "مسجد الجمعية الشرعية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamiya_light_18sp_top.png"
+    },
+    {
+      "file": "jamiya_light_large_top.png",
+      "set": "new",
+      "article_slug": "jamiya",
+      "article_title_ar": "مسجد الجمعية الشرعية",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jamiya_light_large_top.png"
+    },
+    {
+      "file": "jubaili_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "jubaili_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_dark_18sp_top.png"
+    },
+    {
+      "file": "jubaili_dark_large_top.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_dark_large_top.png"
+    },
+    {
+      "file": "jubaili_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_light_18sp_mid-1.png"
+    },
+    {
+      "file": "jubaili_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_light_18sp_top.png"
+    },
+    {
+      "file": "jubaili_light_large_top.png",
+      "set": "new",
+      "article_slug": "jubaili",
+      "article_title_ar": "مسجد الجبيلي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/jubaili_light_large_top.png"
+    },
+    {
+      "file": "khafifa_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "khafifa",
+      "article_title_ar": "معلومات خفيفة عن ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/khafifa_dark_18sp_top.png"
+    },
+    {
+      "file": "khafifa_dark_large_top.png",
+      "set": "new",
+      "article_slug": "khafifa",
+      "article_title_ar": "معلومات خفيفة عن ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/khafifa_dark_large_top.png"
+    },
+    {
+      "file": "khafifa_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "khafifa",
+      "article_title_ar": "معلومات خفيفة عن ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/khafifa_light_18sp_top.png"
+    },
+    {
+      "file": "khafifa_light_large_top.png",
+      "set": "new",
+      "article_slug": "khafifa",
+      "article_title_ar": "معلومات خفيفة عن ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/khafifa_light_large_top.png"
+    },
+    {
+      "file": "lashina_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "lashina_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_dark_18sp_top.png"
+    },
+    {
+      "file": "lashina_dark_large_top.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_dark_large_top.png"
+    },
+    {
+      "file": "lashina_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_light_18sp_mid-1.png"
+    },
+    {
+      "file": "lashina_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_light_18sp_top.png"
+    },
+    {
+      "file": "lashina_light_large_top.png",
+      "set": "new",
+      "article_slug": "lashina",
+      "article_title_ar": "مسجد اللاشينة",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/lashina_light_large_top.png"
+    },
+    {
+      "file": "mamoun_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "mamoun_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_dark_18sp_top.png"
+    },
+    {
+      "file": "mamoun_dark_large_top.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_dark_large_top.png"
+    },
+    {
+      "file": "mamoun_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_light_18sp_mid-1.png"
+    },
+    {
+      "file": "mamoun_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_light_18sp_top.png"
+    },
+    {
+      "file": "mamoun_light_large_top.png",
+      "set": "new",
+      "article_slug": "mamoun",
+      "article_title_ar": "مدرسة مأمون عامر الثانوية",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mamoun_light_large_top.png"
+    },
+    {
+      "file": "mukhtasar_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "mukhtasar_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_dark_18sp_top.png"
+    },
+    {
+      "file": "mukhtasar_dark_large_top.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_dark_large_top.png"
+    },
+    {
+      "file": "mukhtasar_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_light_18sp_mid-1.png"
+    },
+    {
+      "file": "mukhtasar_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_light_18sp_top.png"
+    },
+    {
+      "file": "mukhtasar_light_large_top.png",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "article_title_ar": "مختصر تاريخ ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/mukhtasar_light_large_top.png"
+    },
+    {
+      "file": "rahman_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "rahman_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_dark_18sp_top.png"
+    },
+    {
+      "file": "rahman_dark_large_top.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_dark_large_top.png"
+    },
+    {
+      "file": "rahman_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_light_18sp_mid-1.png"
+    },
+    {
+      "file": "rahman_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_light_18sp_top.png"
+    },
+    {
+      "file": "rahman_light_large_top.png",
+      "set": "new",
+      "article_slug": "rahman",
+      "article_title_ar": "مسجد الرحمن الرحيم",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/rahman_light_large_top.png"
+    },
+    {
+      "file": "ridwan_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "ridwan_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_dark_18sp_top.png"
+    },
+    {
+      "file": "ridwan_dark_large_top.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_dark_large_top.png"
+    },
+    {
+      "file": "ridwan_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_light_18sp_mid-1.png"
+    },
+    {
+      "file": "ridwan_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_light_18sp_top.png"
+    },
+    {
+      "file": "ridwan_light_large_top.png",
+      "set": "new",
+      "article_slug": "ridwan",
+      "article_title_ar": "مسجد الرضوان",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/ridwan_light_large_top.png"
+    },
+    {
+      "file": "shihabi_dark_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_dark_18sp_mid-1.png"
+    },
+    {
+      "file": "shihabi_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_dark_18sp_top.png"
+    },
+    {
+      "file": "shihabi_dark_large_top.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_dark_large_top.png"
+    },
+    {
+      "file": "shihabi_light_18sp_mid-1.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "mid-1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_light_18sp_mid-1.png"
+    },
+    {
+      "file": "shihabi_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_light_18sp_top.png"
+    },
+    {
+      "file": "shihabi_light_large_top.png",
+      "set": "new",
+      "article_slug": "shihabi",
+      "article_title_ar": "مسجد الشهابي",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shihabi_light_large_top.png"
+    },
+    {
+      "file": "shuyukh_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "shuyukh",
+      "article_title_ar": "شيوخ بلد ميت يعيش عبر التاريخ",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shuyukh_dark_18sp_top.png"
+    },
+    {
+      "file": "shuyukh_dark_large_top.png",
+      "set": "new",
+      "article_slug": "shuyukh",
+      "article_title_ar": "شيوخ بلد ميت يعيش عبر التاريخ",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shuyukh_dark_large_top.png"
+    },
+    {
+      "file": "shuyukh_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "shuyukh",
+      "article_title_ar": "شيوخ بلد ميت يعيش عبر التاريخ",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shuyukh_light_18sp_top.png"
+    },
+    {
+      "file": "shuyukh_light_large_top.png",
+      "set": "new",
+      "article_slug": "shuyukh",
+      "article_title_ar": "شيوخ بلد ميت يعيش عبر التاريخ",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/shuyukh_light_large_top.png"
+    },
+    {
+      "file": "stats2021_dark_18sp_top.png",
+      "set": "new",
+      "article_slug": "stats2021",
+      "article_title_ar": "إحصائيات عام 2021 عن ميت يعيش",
+      "theme": "dark",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/stats2021_dark_18sp_top.png"
+    },
+    {
+      "file": "stats2021_dark_large_top.png",
+      "set": "new",
+      "article_slug": "stats2021",
+      "article_title_ar": "إحصائيات عام 2021 عن ميت يعيش",
+      "theme": "dark",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/stats2021_dark_large_top.png"
+    },
+    {
+      "file": "stats2021_light_18sp_top.png",
+      "set": "new",
+      "article_slug": "stats2021",
+      "article_title_ar": "إحصائيات عام 2021 عن ميت يعيش",
+      "theme": "light",
+      "size": "18sp",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/stats2021_light_18sp_top.png"
+    },
+    {
+      "file": "stats2021_light_large_top.png",
+      "set": "new",
+      "article_slug": "stats2021",
+      "article_title_ar": "إحصائيات عام 2021 عن ميت يعيش",
+      "theme": "light",
+      "size": "large",
+      "position": "top",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/main/new/stats2021_light_large_top.png"
+    }
+  ]
+}
