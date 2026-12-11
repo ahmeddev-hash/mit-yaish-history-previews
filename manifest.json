@@ -8,13 +8,14 @@
     "generated": "2026-12-11",
     "pinned_commit": "165945edb92e99e5ad0e761e37dcf9298f4c17dd",
     "before_images_total": 31,
-    "contact_sheets_total": 45,
+    "contact_sheets_total": 48,
     "contact_sheets_commit": "b54d4ab088878aa788f7bcd75c3f673b6bef8e2a",
     "portrait_classification": "portrait-classification.json",
     "verification_log": "verification-log.md",
     "release_candidate_commit": "f9cb2bef30af4d5c95059343ad1b0906cffc1efe",
     "release_candidate_reshot_commit": "ae906daaf663a09b71928b0177a567583721f779",
-    "capture_commit_note": "Original 245 previews captured at mit_yaish_commit 808363f; 1 replaced + 9 added re-shots captured at release_candidate_commit. Unaffected screens proven unchanged (6/8 sample re-shoots pixel-identical, 2 explained harness diffs)."
+    "capture_commit_note": "Original 245 previews captured at mit_yaish_commit 808363f; 1 replaced + 9 added re-shots captured at release_candidate_commit. Unaffected screens proven unchanged (6/8 sample re-shoots pixel-identical, 2 explained harness diffs).",
+    "contact_sheets_coverage": "254 previews (245 original + 9 release-candidate additions; 1 replacement re-shot in rebuilt sheet_current_fulls.jpg)"
   },
   "images": [
     {
@@ -3046,7 +3047,8 @@
       "file": "sheet_current_fulls.jpg",
       "set": "current",
       "article_slug": "fulls",
-      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_fulls.jpg"
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/48d56454a484d69d5af6b438e12c4e407033dd0f/contact-sheets/sheet_current_fulls.jpg",
+      "rebuilt_note": "Rebuilt 2026-12-11 with re-shot scholars1_light_18sp_full.png (C1-02 earring removed)."
     },
     {
       "file": "sheet_current_guards.jpg",
@@ -3281,6 +3283,24 @@
       "set": "new",
       "article_slug": "stats2021",
       "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_stats2021.jpg"
+    },
+    {
+      "file": "sheet_rc_app-home.jpg",
+      "set": "rc",
+      "article_slug": "app-home",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/48d56454a484d69d5af6b438e12c4e407033dd0f/contact-sheets/sheet_rc_app-home.jpg"
+    },
+    {
+      "file": "sheet_rc_search.jpg",
+      "set": "rc",
+      "article_slug": "search",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/48d56454a484d69d5af6b438e12c4e407033dd0f/contact-sheets/sheet_rc_search.jpg"
+    },
+    {
+      "file": "sheet_rc_scholars1-c102.jpg",
+      "set": "rc",
+      "article_slug": "scholars1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/48d56454a484d69d5af6b438e12c4e407033dd0f/contact-sheets/sheet_rc_scholars1-c102.jpg"
     }
   ]
 }

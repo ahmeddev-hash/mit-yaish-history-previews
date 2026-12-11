@@ -49,12 +49,14 @@ different image was ever presented as a “before”.
 
 ## Contact sheets
 
-[contact-sheets.html](contact-sheets.html) — 45 contact sheets covering all
-245 previews (4–6 per sheet, grouped by set and article, light before
+[contact-sheets.html](contact-sheets.html) — 48 contact sheets covering all
+254 previews (2–6 per sheet, grouped by set and article, light before
 dark, native-resolution cells with filename labels), each with direct
 links to the original pinned images. Sheet files live in `contact-sheets/`
-and are listed in `manifest.json` under `contact_sheets`, pinned to commit
-`b54d4ab088878aa788f7bcd75c3f673b6bef8e2a`.
+and are listed in `manifest.json` under `contact_sheets` (original 44 sheets
+pinned to commit `b54d4ab088878aa788f7bcd75c3f673b6bef8e2a`; the 3
+release-candidate sheets and the rebuilt `sheet_current_fulls.jpg` are pinned
+in the manifest to their upload commit).
 
 ## Portrait classification
 
