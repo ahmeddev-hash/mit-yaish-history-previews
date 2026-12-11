@@ -1,0 +1,898 @@
+{
+  "meta": {
+    "total": 98,
+    "by_classification": {
+      "restored": 90,
+      "original": 5,
+      "ai_generated": 3
+    },
+    "displayed": 87,
+    "not_displayed": 11,
+    "generated": "2026-12-11",
+    "note": "Abbreviated public classification table. classification: original = documented original photo, restored = restoration of a real source photo, ai_generated = AI-generated approximated face, unconfirmed. asset_sha256 is the SHA-256 of the bundled WebP portrait asset."
+  },
+  "portraits": [
+    {
+      "portrait_id": "C1-01",
+      "name": "عبد الله درويش زلط",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "16c0e36eacb023d7f9ab7f8dac8226857134e2d236463b2fa9b273d996d5abb1"
+    },
+    {
+      "portrait_id": "C1-02",
+      "name": "عبد المعبود الجبيلي",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "fe8d137a70fc5ae3aa63b7f7c206e8eb9b135d6e95979754e1662cd4a02d7461"
+    },
+    {
+      "portrait_id": "C1-03",
+      "name": "احمد حامد سلامة سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "0e84825271f197cab8ed5933761ba2cbb014dee42d7b53b6d51d09219b897a96"
+    },
+    {
+      "portrait_id": "C1-04",
+      "name": "عبدالوهاب محمد حسن سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "ce2f8d51697b0cee15c2d42c56b6ac72820a0bd47dc27cf3cfbb4ce5e2f4d731"
+    },
+    {
+      "portrait_id": "C1-05",
+      "name": "نادر كمال بطرس رزق",
+      "classification": "original",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "a5e679079b3c47de4831cc9f022a9c06732e0d7c463bd2c03db524f36d358820"
+    },
+    {
+      "portrait_id": "C1-06",
+      "name": "ريموندا ادوارد بطرس رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "c3e8ab754bd6cebc8cf0f1a11aaafa162997c1abbacbb2c629f5811a54afc161"
+    },
+    {
+      "portrait_id": "C1-07",
+      "name": "رؤوف ادوارد بطرس رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "66d66dc55a4a4565abd04b63d9b625959d2d062475e13a0bfd695d6fdacd03fd"
+    },
+    {
+      "portrait_id": "C1-08",
+      "name": "بطرس مترى بطرس رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "84496192f44db4351eb32539e89a9bf5c925d6849868c4f7fb6b09b82aa05315"
+    },
+    {
+      "portrait_id": "C1-09",
+      "name": "نهلة السيد امام الجمال",
+      "classification": "original",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "d7a1a27f7af20d358bba637950a7f66f03f399689010b935a5aa4e6c0e69b192"
+    },
+    {
+      "portrait_id": "C1-10",
+      "name": "مجدى محمد حسن سنة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "eb8b037709b64c89991e82f5c6d2e9a68645bc4f1eaf13a0e04f66f67d68277a"
+    },
+    {
+      "portrait_id": "C1-11",
+      "name": "على السيد على عبده",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "5b4ee2367cf24af8ccbd5a291abc5333703a4805c68780516ee0411ec248596f"
+    },
+    {
+      "portrait_id": "C1-12",
+      "name": "عبد المسيح سمعان",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "b9617f93f792e330c2eef580364e47cf61583d41ce80b20bba62676723555818"
+    },
+    {
+      "portrait_id": "C1-13",
+      "name": "احمد عبد الفتاح خلف الله",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "910a6126fe46a5469c43173c7940c510a0e4360643d377ff61881f84a7469376"
+    },
+    {
+      "portrait_id": "C1-14",
+      "name": "سهام المهدى دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "fee90ecadc7ac2de144918933a2d39e83ef0888e5f39fc920d2db453e00e1fb3"
+    },
+    {
+      "portrait_id": "C1-15",
+      "name": "زكريا عبد الفتاح خلف الله",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "a82ab10a81f01ec9cb6abc8ce662cbb7173c0b6a8a19d49204d988df732d6069"
+    },
+    {
+      "portrait_id": "C1-16",
+      "name": "يحيى محمد عبد الله سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "8b4051f1be12b9023e04163612432b9c6ce338e8d890b5de7007adcae1a43f25"
+    },
+    {
+      "portrait_id": "C1-17",
+      "name": "ايمن فتحى عرفة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "633b4bd478bb12b51534c454bccfb755353bb6edac327a551409cfc235ef5591"
+    },
+    {
+      "portrait_id": "C1-18",
+      "name": "سلوى زكى عبد البر عرفة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "adcc624fbd9a3395019865e85cb62d587c63d452d1e5c8418d916f7ac67a55d4"
+    },
+    {
+      "portrait_id": "C1-19",
+      "name": "محمود رمزى لاشين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "e252b5dd9c66fc6832dd0758960115c2390738dad1499e656c993227f02bc3d9"
+    },
+    {
+      "portrait_id": "C1-20",
+      "name": "محمد سعد الدين عامر",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "3fb057b296507fe9001885bd6e9640af88fb9a2870593d93f95a645bae664a40"
+    },
+    {
+      "portrait_id": "C1-21",
+      "name": "احمد محمد على سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "70e452c06cb67558fa299f9460faa56c2c1dbfb197c2fd948f7ee24bee9f2f74"
+    },
+    {
+      "portrait_id": "C1-22",
+      "name": "احمد القرشى",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "81740bbd60d92e5c3515e25dd722f499b4c06b923cef969214c8843b1806ea9f"
+    },
+    {
+      "portrait_id": "C1-23",
+      "name": "احمد يحيى مصطفى",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "cf98285d9e73451b7d7c9155a1fbe4654dff29ae2134ac53042dd662ea363ed0"
+    },
+    {
+      "portrait_id": "C1-24",
+      "name": "لبنى عبد العزيز القرشى",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_5c9ad1514a66",
+      "asset_sha256": "3825bfbaa0a35ecbbf440e5bfa919435b8d9242df65dcf379e37a52048d5fa0f"
+    },
+    {
+      "portrait_id": "C2-01",
+      "name": "أحمد علي عبده",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "369528499177e119d20716128ae06961e860f2e5b342e9ca11ff220805c1ffb3"
+    },
+    {
+      "portrait_id": "C2-02",
+      "name": "داليا أحمد عبده",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "a5e0d5e7a8ee5b77cd79c201ad3633545eb53261b5cd399d809c4824da9e85e1"
+    },
+    {
+      "portrait_id": "C2-03",
+      "name": "أسامة أحمد خلف الله",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "a5f76218e4c28b5ab8c3f5312f3475e363a353a1536f321b7c2f3215c5406da0"
+    },
+    {
+      "portrait_id": "C2-04",
+      "name": "حسن شهدي دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "a9f1e4b44ec955286fd75ae9ea0df71995be9e40375df49dec54f18229f297ed"
+    },
+    {
+      "portrait_id": "C2-05",
+      "name": "محمد عبد العزيز زلط",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "5cc650ce092af0f69b0fbdba609cc9a48ff5a82a55cc9b6005409e3830857236"
+    },
+    {
+      "portrait_id": "C2-06",
+      "name": "أحمد زكريا زلط",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "d831a9ac5e0440eb7bfde224e49e425b95c24a0add4a8c79909d08e721d70937"
+    },
+    {
+      "portrait_id": "C2-07",
+      "name": "أسامة حمدي البراموني",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "c3e989253135391acb5f6d5ed94b8f8ed7ff33c11c90b07b19622d16fac4fa60"
+    },
+    {
+      "portrait_id": "C2-08",
+      "name": "ياسر أحمد ناصف",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "9a91bdc6e7ba001c265ea5102bfdbf57aa1814d90e2d989213da74b622f906e6"
+    },
+    {
+      "portrait_id": "C2-09",
+      "name": "علي أبو بكر",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "2d2f9f30ebd080b144a54c01f0b72f7797f36e7bd563a2c28dc99452d21528b7"
+    },
+    {
+      "portrait_id": "C2-10",
+      "name": "أحمد جلال لاشين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "f08e2d289d8186685e3bef0ad48ce8543011e5f60e6cea0858dfcb0ad23cdd1c"
+    },
+    {
+      "portrait_id": "C2-11",
+      "name": "حسام محمد حمزة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "8e3189b8fb4bd01874d1c34c005f7ada9d6d379f7018c6fa2c71f103ef29a17a"
+    },
+    {
+      "portrait_id": "C2-12",
+      "name": "طارق عبوده دحروج",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": null,
+      "asset_sha256": "96514f8acc543f4294024b4a262078382a69f304db091b74f2d41d06cfb82890"
+    },
+    {
+      "portrait_id": "C2-13",
+      "name": "عزيزة دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "565712fafb1a9b4ef351cf180d04d6d4294dde1389845a49919f3dab5c52cab3"
+    },
+    {
+      "portrait_id": "C2-14",
+      "name": "سمية شوقي نوح",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "9e9a50d97379b5a6490ef9eb0a1c74ae8cc341212f4256e24b8cb3dd9a675f80"
+    },
+    {
+      "portrait_id": "C2-15",
+      "name": "نادية شوقي نوح",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_885f318820ff",
+      "asset_sha256": "ccd0a6db353077b02b2f0a6c1020e47afafc057fbcf20171110098353e461983"
+    },
+    {
+      "portrait_id": "C2-16",
+      "name": "مروة شوقي نوح",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": null,
+      "asset_sha256": "775ae7ae2571ab2939768b1d944d46977dca63f11245e7d5f142619ebdf79c8f"
+    },
+    {
+      "portrait_id": "G3-01",
+      "name": "الحاج محمد ناصف",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_df0578f52d69",
+      "asset_sha256": "6d9871be6d2d58cbe5491e5d482916c485d40d51f364a16144df98d9272256cb"
+    },
+    {
+      "portrait_id": "G3-02",
+      "name": "الأستاذ عبد المنعم صديق خليفة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_df0578f52d69",
+      "asset_sha256": "7f090cb2c5db2e9241f7652f56bfaee2be8e7953d35104c94064d417010413b2"
+    },
+    {
+      "portrait_id": "G3-03",
+      "name": "الأستاذ أحمد السيد ناصف",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_df0578f52d69",
+      "asset_sha256": "9e586c2152808344fbd95990e218f634a2c093cc81962e27e6de5d1d52dd86be"
+    },
+    {
+      "portrait_id": "G3-04",
+      "name": "الشيخ طه سيد",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_9bf4ca3e8bcb",
+      "asset_sha256": "65d21283491888db5926ed65be582e5a22f2b7edd7453e9b3f902bdab78a4c52"
+    },
+    {
+      "portrait_id": "G3-05",
+      "name": "الحاج محمد عبد الله سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_9bf4ca3e8bcb",
+      "asset_sha256": "e3e653ae2966f087f1650848398cd578b658d08421010ca147c082893499e99f"
+    },
+    {
+      "portrait_id": "G3-06",
+      "name": "الحاج عبد الحليم سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_9bf4ca3e8bcb",
+      "asset_sha256": "cf81a043b43b041ab0b42c8d9201cf9e0a037dd330f1e27e7f575d5b79e16aa2"
+    },
+    {
+      "portrait_id": "G3-07",
+      "name": "الحاج حسين دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_a5f81b88901b",
+      "asset_sha256": "a971e603cd3b713c78c0164f6f3c88f35bfee9b7362c47fb89ccba389f736634"
+    },
+    {
+      "portrait_id": "G3-08",
+      "name": "الحاجة كريمة محمد الشهابي",
+      "classification": "original",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_a5f81b88901b",
+      "asset_sha256": "395f6401ac06a70b1b58416f9e1b13c7382c4e357a71baf52334da562ffefe37"
+    },
+    {
+      "portrait_id": "G3-09",
+      "name": "الحاج سيد أبو العطا",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_a5f81b88901b",
+      "asset_sha256": "07a2b1f5fcd9909dd6f839b981c8e01d6f076236c623de4cf1ee63ba7aae301c"
+    },
+    {
+      "portrait_id": "G3-10",
+      "name": "الشيخ أحمد صادق عبد النبي",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_a5f81b88901b",
+      "asset_sha256": "934244b403be8c2e3c04943b25089d65c75d4825c0ecfc5088bb60444cd5713e"
+    },
+    {
+      "portrait_id": "G3-11",
+      "name": "الشيخ محمد محمد أبو العنين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_a5f81b88901b",
+      "asset_sha256": "985fd817b0a733c4818ecb34f5929e813ca938ca69b63b931e4ebec426b9ac7a"
+    },
+    {
+      "portrait_id": "G3-12",
+      "name": "الحاج محمد الجعفراوي",
+      "classification": "original",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "50b4db4fb402b65da90bc278c5bf0a69d985b4544a7af42c58e0281957642935"
+    },
+    {
+      "portrait_id": "G3-13",
+      "name": "رائد هاني عبد العزيز عيسى",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "f4d7c0fec367702358b06d52fbd3395c23408125b672f35811037a41f4922d62"
+    },
+    {
+      "portrait_id": "G3-14",
+      "name": "نقيب أحمد مهدي عبده",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "6aee7cadfd64a1d5f7e861a035b9e612e827ef5bbfc25e27171898907547580d"
+    },
+    {
+      "portrait_id": "G3-15",
+      "name": "الحاج صلاح النادي",
+      "classification": "original",
+      "confirmation_status": "unconfirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": null,
+      "asset_sha256": "64ddd80d5be4edb37c70691c0f8a2a4cd9dce9510788c536b7f68a7e34b49e84"
+    },
+    {
+      "portrait_id": "G3-16",
+      "name": "الحاج سيد سليمان داوود",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "excluded_out_of_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "19904e685c90467f7f1074d4736fd7aac78d6f467f663115f19c5528afe12620"
+    },
+    {
+      "portrait_id": "G3-17",
+      "name": "الأستاذ صبري عبد المعبود لاشين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "99e25cdcad488d1626f9df5ee0ae9e041362c5223fd1e6d93aab66e62bc4035d"
+    },
+    {
+      "portrait_id": "G3-18",
+      "name": "البطل صبري الشحات هنداوي",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "fa730779f125a960232561dd45d0a95bb9499f9f4af3a566b5228084fabcfc6a"
+    },
+    {
+      "portrait_id": "G3-19",
+      "name": "لواء مهندس أحمد محمد سبع",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "excluded_out_of_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "deff1922ff737ae9247152b0646c6990fbf3d470ea04f7dad329d07e1be793e7"
+    },
+    {
+      "portrait_id": "G3-20",
+      "name": "البطل أحمد زهدي مهدي يوسف عرفة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "53c0317deedf0c51e0b547204c61d37589f01d0b43d4842cfe9e362f71451c39"
+    },
+    {
+      "portrait_id": "G3-21",
+      "name": "ملازم أول خالد حامد الحافي",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "cf5d6dc2d9fc522d08e1ebec9f3ccdf7eeebb60445a7e60f71301d9be647abef"
+    },
+    {
+      "portrait_id": "G3-22",
+      "name": "البطل أحمد صديق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "c2ddb1a1457a5104a2e54983cc573bf67856178d80ec7f2f2466f2f35b22f8ba"
+    },
+    {
+      "portrait_id": "G3-23",
+      "name": "البطل عبد الله سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "ff0d0307d643d6a1fe9962a9798c6f75ac6e8bf0ab76db60246ac71af80ac65a"
+    },
+    {
+      "portrait_id": "G3-24",
+      "name": "البطل امام مقلة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "e08296e6cd4d19bb1af994a15460676db63b659e0b6c4ea8c03cf37e03c665b4"
+    },
+    {
+      "portrait_id": "G3-25",
+      "name": "البطل محمد أبو سنة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "4e3232c9f621b4a3508634f062cc5243619c1748979b117bd2f5eba408ac50d4"
+    },
+    {
+      "portrait_id": "G3-26",
+      "name": "البطل محمد عبد العزيز سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "1c5e3742e2d5fe427d701e9680b0fc555ad4e16b90624897c2ca4024e14e1679"
+    },
+    {
+      "portrait_id": "G3-27",
+      "name": "البطل عبد الواحد مقلة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "f0e38fe9adfd75f7b0e78634499571c67436ae19ff8549930d3184f0354cc94d"
+    },
+    {
+      "portrait_id": "G3-28",
+      "name": "نقيب عبد العزيز مرعي",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "da510ad536d3aa45cc4197c2c104336abc65b22927413b352462a4fb1e741b15"
+    },
+    {
+      "portrait_id": "G3-29",
+      "name": "الشهيد فخري مصطفى",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "fbe7bb40cabbfd9f8a832cb6d9b5823542e7fe3ebb868d789d476ff799dfd4ab"
+    },
+    {
+      "portrait_id": "G3-30",
+      "name": "الشهيد سيد عبد العال",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "ef067f09db65936a4c960ff4936907e7c8198557314e8254d3040ce1a3bff4e1"
+    },
+    {
+      "portrait_id": "G3-31",
+      "name": "البطل السيد محمد ابراهيم ابو العطا",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "AorK5GgHRtLG6e9CVcQC",
+      "asset_sha256": "513621ed7dcd1883f7c5ded3be13c7490678af93d0e74593e9abf91e3f7453be"
+    },
+    {
+      "portrait_id": "G3-32",
+      "name": "الشيخ عطية خليل",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_3bc5c88415d9",
+      "asset_sha256": "63aa1e59031566092646b576719f49922215488a1334186539bf4397a44fbbb1"
+    },
+    {
+      "portrait_id": "G3-33",
+      "name": "الحاج أحمد عطية خليل",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_3bc5c88415d9",
+      "asset_sha256": "f6acaf2ce31114a3aa4dacd6ff7f958dfe2840f1e4851608a0a52472bad8c905"
+    },
+    {
+      "portrait_id": "G3-34",
+      "name": "الأستاذ علاء محمد السعيد أبو العطا",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_3bc5c88415d9",
+      "asset_sha256": "99401535b4a1fcbc1575ec06d37b11b8358cd77c3483c82e32393ed4ac9d886e"
+    },
+    {
+      "portrait_id": "G3-35",
+      "name": "الحاج جمال أبو إمام",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "excluded_out_of_display",
+      "article_reference": "history_199b35cc47ee",
+      "asset_sha256": "5c6429535e67277b0eadbbe279f0acab2cde2cd27cb130c01c9a79df55b89e17"
+    },
+    {
+      "portrait_id": "G3-36",
+      "name": "الحاج زاهد أبو زيدان",
+      "classification": "ai_generated",
+      "confirmation_status": "unconfirmed",
+      "display_status": "excluded_out_of_display",
+      "article_reference": "history_2960e2a10804",
+      "asset_sha256": "d2f01af6a51eff646aa0feb9d6a2658b1905ab31c93e7094951db2730a80de92"
+    },
+    {
+      "portrait_id": "G3-37",
+      "name": "الحاج محمد الأسمر",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_199b35cc47ee",
+      "asset_sha256": "77ae4d4eb5f1b8de0e005a790bf4a71c3871ef952beb40d9a880e48c07ace555"
+    },
+    {
+      "portrait_id": "G3-38",
+      "name": "الشيخ مأمون محمد دهب",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "94c89cebb32748b7f5fe96c5d146a3b2a3c3b399d262d09d18740bcb4171b991"
+    },
+    {
+      "portrait_id": "G3-39",
+      "name": "الشيخ ذكي السيد علي عامر",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "253928429e710b183967a383692b5d5b1dcc47efd0dec1eb5742e8cfe1fc54a3"
+    },
+    {
+      "portrait_id": "G3-40",
+      "name": "الشيخ وهبة علي أبو الحج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "6c661546b727c42a3acea159c9386bbe58e92cefdff4577c6339238ce76855c8"
+    },
+    {
+      "portrait_id": "G3-41",
+      "name": "الشيخ عبد الواحد عمران",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "ae5b7f7273c5893def41f70aff997e0085016f6379c6572ca25784ed3710fbf4"
+    },
+    {
+      "portrait_id": "G3-42",
+      "name": "الشيخ محمد وهبة أبو الحج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "6448a317af0f24959dd6fedcd15e21e59a9c25a374fdd128d415c8f765eec513"
+    },
+    {
+      "portrait_id": "G3-43",
+      "name": "الشيخ علوان أبو العطا",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "2cf410b7264dd3e6d1fd94635609184d53d1d9f59579ecc7ac04ab7c036568c3"
+    },
+    {
+      "portrait_id": "G3-44",
+      "name": "الشيخ عبد المجيد مخيمر لاشين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "a9361f95199ae7ca2c569f0d0b18859d799eaaeb1b834bb2f46e29f0d39f2029"
+    },
+    {
+      "portrait_id": "G3-45",
+      "name": "الشيخ أحمد زيادة",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_fafb671b0515",
+      "asset_sha256": "5274bc130ad9d0fa2f34710c88fcd8834e034848e308e6044ce5fc2409bd7eec"
+    },
+    {
+      "portrait_id": "R01",
+      "name": "يوسف عبد العزيز أبو العطا",
+      "classification": "ai_generated",
+      "confirmation_status": "unconfirmed",
+      "display_status": "excluded_out_of_display",
+      "article_reference": "history_db1f23fb537b",
+      "asset_sha256": "6c50b532c933ce63e126c485514d5588917388d0170cbe373ce23aa0062ca9e8"
+    },
+    {
+      "portrait_id": "R02",
+      "name": "مدحت يوسف أبو العطا",
+      "classification": "restored",
+      "confirmation_status": "unconfirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": null,
+      "asset_sha256": "656227c88484b0aced46c178119b76520c252e888cf0a8c28a9ef274c6ac7b20"
+    },
+    {
+      "portrait_id": "R03",
+      "name": "فتحي سليمان سلطان",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_df0578f52d69",
+      "asset_sha256": "7cab8df6829b2a2fab9e729b30451f56ee64fd217e738732e314dd499c9c18f2"
+    },
+    {
+      "portrait_id": "R04",
+      "name": "بطرس افندى رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_724459e6cb55",
+      "asset_sha256": "62ad0cf5112345f724c87d3c92a8b1850920afa94f1ac24f6f9004dea82b9c46"
+    },
+    {
+      "portrait_id": "R05",
+      "name": "عيداروس حسن رزق سبع",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_0a68f4a4f1de",
+      "asset_sha256": "9ba0a6ab1ef9da37c366513eb69aff2699161ff7b866e87cbf890de903eaf8ac"
+    },
+    {
+      "portrait_id": "R06",
+      "name": "ابراهيم ابراهيم دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_bc451f63f199",
+      "asset_sha256": "408ab1eb6f69fbd7d7aa5bc5e38d1d984d71e9e3e234cd7bb8da68292b6f5f39"
+    },
+    {
+      "portrait_id": "R07",
+      "name": "ابراهيم حسين دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": "history_bc451f63f199",
+      "asset_sha256": "c9eb0ea152d0f2c063fd3f09c31681fb858e78104c712ba60acff8a78e2f1f80"
+    },
+    {
+      "portrait_id": "R08",
+      "name": "إلياس يوسف بربري",
+      "classification": "ai_generated",
+      "confirmation_status": "unconfirmed",
+      "display_status": "bundled_not_displayed",
+      "article_reference": null,
+      "asset_sha256": "b32a8ec295d7ae6f2af3deead73d3bd66e3c815c16d9f734a8dcaf553a731157"
+    },
+    {
+      "portrait_id": "R09",
+      "name": "حسين ابراهيم دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_bc451f63f199",
+      "asset_sha256": "4f9725e3ee182e6370efa92dbd45bf43ebddbd32703cef96c5d57da466222b49"
+    },
+    {
+      "portrait_id": "R10",
+      "name": "شهدى ابراهيم ابراهيم دحروج",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_bc451f63f199",
+      "asset_sha256": "b1acccb42df3e24a89dd36ecbaf9ed25606bbadeca144d6090b2482033ddd1f3"
+    },
+    {
+      "portrait_id": "R11",
+      "name": "ادوارد بطرس رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_6b4f3a1206a3",
+      "asset_sha256": "b1ef6385430c5c085f5a6f8e60aef730e8dc573709c41b55ee732a0bbfde5cb3"
+    },
+    {
+      "portrait_id": "R12",
+      "name": "أحمد أبو لاشين",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_63a7e0f894cc",
+      "asset_sha256": "8f87d84939c2b5071deb2a2642f85f775bf6388f3fa79e572565479666add852"
+    },
+    {
+      "portrait_id": "R13",
+      "name": "جونى يوسف رزق",
+      "classification": "restored",
+      "confirmation_status": "confirmed",
+      "display_status": "wired_in_display",
+      "article_reference": "history_94bb53bae428",
+      "asset_sha256": "54d9c72ade6cba7fc09b12a551c60460337d7e067ebcee7dd52d59c515cf1c63"
+    }
+  ]
+}

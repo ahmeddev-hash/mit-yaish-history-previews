@@ -7,7 +7,11 @@
     "total": 245,
     "generated": "2026-12-11",
     "pinned_commit": "165945edb92e99e5ad0e761e37dcf9298f4c17dd",
-    "before_images_total": 31
+    "before_images_total": 31,
+    "contact_sheets_total": 45,
+    "contact_sheets_commit": "b54d4ab088878aa788f7bcd75c3f673b6bef8e2a",
+    "portrait_classification": "portrait-classification.json",
+    "verification_log": "verification-log.md"
   },
   "images": [
     {
@@ -2892,6 +2896,278 @@
       "note": 5,
       "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/165945edb92e99e5ad0e761e37dcf9298f4c17dd/before/note5_home_light_large_top.png",
       "sha256": "6d278578627975cfe73df44fe78f90fbee6fb70cdc310fcfaf2dbbd795ebfd4f"
+    }
+  ],
+  "contact_sheets": [
+    {
+      "file": "sheet_current_abualatta.jpg",
+      "set": "current",
+      "article_slug": "abualatta",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_abualatta.jpg"
+    },
+    {
+      "file": "sheet_current_american.jpg",
+      "set": "current",
+      "article_slug": "american",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_american.jpg"
+    },
+    {
+      "file": "sheet_current_azhar.jpg",
+      "set": "current",
+      "article_slug": "azhar",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_azhar.jpg"
+    },
+    {
+      "file": "sheet_current_church.jpg",
+      "set": "current",
+      "article_slug": "church",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_church.jpg"
+    },
+    {
+      "file": "sheet_current_fath.jpg",
+      "set": "current",
+      "article_slug": "fath",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_fath.jpg"
+    },
+    {
+      "file": "sheet_current_fulls.jpg",
+      "set": "current",
+      "article_slug": "fulls",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_fulls.jpg"
+    },
+    {
+      "file": "sheet_current_guards.jpg",
+      "set": "current",
+      "article_slug": "guards",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_guards.jpg"
+    },
+    {
+      "file": "sheet_current_heroes1.jpg",
+      "set": "current",
+      "article_slug": "heroes1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_heroes1.jpg"
+    },
+    {
+      "file": "sheet_current_ittihad.jpg",
+      "set": "current",
+      "article_slug": "ittihad",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_ittihad.jpg"
+    },
+    {
+      "file": "sheet_current_madhoun.jpg",
+      "set": "current",
+      "article_slug": "madhoun",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_madhoun.jpg"
+    },
+    {
+      "file": "sheet_current_mayors.jpg",
+      "set": "current",
+      "article_slug": "mayors",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_mayors.jpg"
+    },
+    {
+      "file": "sheet_current_nahda.jpg",
+      "set": "current",
+      "article_slug": "nahda",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_nahda.jpg"
+    },
+    {
+      "file": "sheet_current_prep.jpg",
+      "set": "current",
+      "article_slug": "prep",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_prep.jpg"
+    },
+    {
+      "file": "sheet_current_sawabaa.jpg",
+      "set": "current",
+      "article_slug": "sawabaa",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_sawabaa.jpg"
+    },
+    {
+      "file": "sheet_current_scholars1.jpg",
+      "set": "current",
+      "article_slug": "scholars1",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_scholars1.jpg"
+    },
+    {
+      "file": "sheet_current_scholars2.jpg",
+      "set": "current",
+      "article_slug": "scholars2",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_scholars2.jpg"
+    },
+    {
+      "file": "sheet_current_shihabi.jpg",
+      "set": "current",
+      "article_slug": "shihabi",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_shihabi.jpg"
+    },
+    {
+      "file": "sheet_current_wahda.jpg",
+      "set": "current",
+      "article_slug": "wahda",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_wahda.jpg"
+    },
+    {
+      "file": "sheet_current_zahid.jpg",
+      "set": "current",
+      "article_slug": "zahid",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_current_zahid.jpg"
+    },
+    {
+      "file": "sheet_new_aburuwaifi.jpg",
+      "set": "new",
+      "article_slug": "aburuwaifi",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_aburuwaifi.jpg"
+    },
+    {
+      "file": "sheet_new_boysprimary.jpg",
+      "set": "new",
+      "article_slug": "boysprimary",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_boysprimary.jpg"
+    },
+    {
+      "file": "sheet_new_boyssecondary.jpg",
+      "set": "new",
+      "article_slug": "boyssecondary",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_boyssecondary.jpg"
+    },
+    {
+      "file": "sheet_new_browse-editor.jpg",
+      "set": "new",
+      "article_slug": "browse-editor",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_browse-editor.jpg"
+    },
+    {
+      "file": "sheet_new_browse.jpg",
+      "set": "new",
+      "article_slug": "browse",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_browse.jpg"
+    },
+    {
+      "file": "sheet_new_expschool.jpg",
+      "set": "new",
+      "article_slug": "expschool",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_expschool.jpg"
+    },
+    {
+      "file": "sheet_new_girlsprimary.jpg",
+      "set": "new",
+      "article_slug": "girlsprimary",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_girlsprimary.jpg"
+    },
+    {
+      "file": "sheet_new_girlssecondary.jpg",
+      "set": "new",
+      "article_slug": "girlssecondary",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_girlssecondary.jpg"
+    },
+    {
+      "file": "sheet_new_heroes2.jpg",
+      "set": "new",
+      "article_slug": "heroes2",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_heroes2.jpg"
+    },
+    {
+      "file": "sheet_new_heroes3.jpg",
+      "set": "new",
+      "article_slug": "heroes3",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_heroes3.jpg"
+    },
+    {
+      "file": "sheet_new_heroes4.jpg",
+      "set": "new",
+      "article_slug": "heroes4",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_heroes4.jpg"
+    },
+    {
+      "file": "sheet_new_home.jpg",
+      "set": "new",
+      "article_slug": "home",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_home.jpg"
+    },
+    {
+      "file": "sheet_new_hospital.jpg",
+      "set": "new",
+      "article_slug": "hospital",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_hospital.jpg"
+    },
+    {
+      "file": "sheet_new_intro.jpg",
+      "set": "new",
+      "article_slug": "intro",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_intro.jpg"
+    },
+    {
+      "file": "sheet_new_jamal.jpg",
+      "set": "new",
+      "article_slug": "jamal",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_jamal.jpg"
+    },
+    {
+      "file": "sheet_new_jamiya.jpg",
+      "set": "new",
+      "article_slug": "jamiya",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_jamiya.jpg"
+    },
+    {
+      "file": "sheet_new_jubaili.jpg",
+      "set": "new",
+      "article_slug": "jubaili",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_jubaili.jpg"
+    },
+    {
+      "file": "sheet_new_khafifa.jpg",
+      "set": "new",
+      "article_slug": "khafifa",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_khafifa.jpg"
+    },
+    {
+      "file": "sheet_new_lashina.jpg",
+      "set": "new",
+      "article_slug": "lashina",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_lashina.jpg"
+    },
+    {
+      "file": "sheet_new_mamoun.jpg",
+      "set": "new",
+      "article_slug": "mamoun",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_mamoun.jpg"
+    },
+    {
+      "file": "sheet_new_mukhtasar.jpg",
+      "set": "new",
+      "article_slug": "mukhtasar",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_mukhtasar.jpg"
+    },
+    {
+      "file": "sheet_new_rahman.jpg",
+      "set": "new",
+      "article_slug": "rahman",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_rahman.jpg"
+    },
+    {
+      "file": "sheet_new_ridwan.jpg",
+      "set": "new",
+      "article_slug": "ridwan",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_ridwan.jpg"
+    },
+    {
+      "file": "sheet_new_shihabi.jpg",
+      "set": "new",
+      "article_slug": "shihabi",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_shihabi.jpg"
+    },
+    {
+      "file": "sheet_new_shuyukh.jpg",
+      "set": "new",
+      "article_slug": "shuyukh",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_shuyukh.jpg"
+    },
+    {
+      "file": "sheet_new_stats2021.jpg",
+      "set": "new",
+      "article_slug": "stats2021",
+      "url": "https://raw.githubusercontent.com/ahmeddev-hash/mit-yaish-history-previews/b54d4ab088878aa788f7bcd75c3f673b6bef8e2a/contact-sheets/sheet_new_stats2021.jpg"
     }
   ]
 }

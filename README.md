@@ -46,3 +46,27 @@ byte compare) — 4 scholars mids for Note 1, 2 scholars1 mids for Note 4,
 are honestly marked as such: scholars2 full (new in F-1) and
 browse-figures light + dark (new in F-1). Nothing was substituted: no
 different image was ever presented as a “before”.
+
+## Contact sheets
+
+[contact-sheets.html](contact-sheets.html) — 45 contact sheets covering all
+245 previews (4–6 per sheet, grouped by set and article, light before
+dark, native-resolution cells with filename labels), each with direct
+links to the original pinned images. Sheet files live in `contact-sheets/`
+and are listed in `manifest.json` under `contact_sheets`, pinned to commit
+`b54d4ab088878aa788f7bcd75c3f673b6bef8e2a`.
+
+## Portrait classification
+
+[portrait-classification.json](portrait-classification.json) — abbreviated
+public classification of the 98 historical portraits: portrait ID, name,
+classification (`original` / `restored` / `ai_generated`), confirmation
+status, display status, article reference, and asset SHA-256.
+5 original, 90 restored, 3 AI-generated (all out of display).
+
+## Verification log
+
+[verification-log.md](verification-log.md) +
+[verification-log.csv](verification-log.csv) — all 276 images (245 previews
++ 31 befores) downloaded unauthenticated from their pinned URLs and
+SHA-256-verified against this manifest: 276/276 pass.
