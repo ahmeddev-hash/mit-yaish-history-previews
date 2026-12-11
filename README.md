@@ -26,22 +26,23 @@ MIT YAISH commit **808363f** on branch **arch/unification-release-prep**
 5. «صورة توضيحية» (illustrative image) chip on category-illustration
    thumbnails.
 
-## Note on unavailable “before” images
+## Pinned image links
 
-10 of the before/after pairs have no before image in this gallery:
+All direct image links in `manifest.json`, `index.html` and
+`before-after.html` are pinned to gallery-repo commit
+**`165945edb92e99e5ad0e761e37dcf9298f4c17dd`** (the commit that holds all
+245 previews + all 31 before images), not to the mutable `main` branch.
+The gallery page itself is served from `main` via GitHub Pages. Each
+manifest entry also carries the image's SHA-256, so a reviewer can verify
+the downloaded file is byte-identical to the reviewed one.
 
-- Note 1 — scholars1/scholars2 mids (4): the before exists only inside the
-  v2 ZIP (`MIT_YAISH_HISTORY_PREVIEWS_CURRENT_108_v2.zip`); the ZIP was not
-  extracted for this staging. Scholars2 full (1): no before ever existed —
-  the full is new in F-1.
-- Note 4 — scholars1 mids, light + dark (2): before exists only inside the
-  v2 ZIP; the frame-region pixel proof in `before-after.html` is the
-  evidence (light band diff mean 0.264/max 6, dark 0.760/max 8, 0.000%
-  pixels > 12).
-- Note 5 — browse-roles light top (1): before exists only inside the v2 ZIP
-  (`MIT_YAISH_HISTORY_PREVIEWS_NEW_134_v2.zip`). Browse-figures light +
-  dark (2): no before ever existed — the shots are new in F-1.
+## Note on “before” images
 
-These pairs are shown with the after image only and the reason stated on
-the page. Nothing was substituted: no different image was ever presented
-as a “before”.
+31 of the 34 before/after pairs now have a before image. The 7 that were
+missing were extracted on 2026-12-11 (owner-approved) from the v2 preview
+ZIPs and verified byte-identical to their ZIP entries (size + CRC32 +
+byte compare) — 4 scholars mids for Note 1, 2 scholars1 mids for Note 4,
+1 browse-roles top for Note 5. Only 3 pairs never had a before image and
+are honestly marked as such: scholars2 full (new in F-1) and
+browse-figures light + dark (new in F-1). Nothing was substituted: no
+different image was ever presented as a “before”.
